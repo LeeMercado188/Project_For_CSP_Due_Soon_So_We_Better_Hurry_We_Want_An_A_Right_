@@ -1,4 +1,1 @@
-<xml xmlns="http://www.w3.org/1999/xhtml">
-  <variables></variables>
-  <block type="pxt-on-start" x="0" y="0"></block>
-</xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="@@xy.GZnfkr@ay8M4h,~" x="0" y="0"><statement name="HANDLER"><block type="gamesetbackgroundcolor" id="oTU:Mk7V(pD^@ivED!w%"><value name="color"><shadow type="colorindexpicker" id="3}Xd+j3f%,cQ#C0pXq7#"><field name="index">5</field></shadow></value></block></statement></block></xml>
